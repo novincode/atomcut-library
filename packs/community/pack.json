@@ -1,0 +1,30 @@
+{
+  "id": "community",
+  "title": "Community",
+  "blurb": null,
+  "kind": "template",
+  "license": null,
+  "attribution": null,
+  "publisher": {
+    "id": "atomcut",
+    "name": "AtomCut"
+  },
+  "tags": [],
+  "files": [
+    {
+      "file": "projects/how-a-black-hole-is-born.motion",
+      "name": "How a black hole is born",
+      "tags": [
+        "space",
+        "physics",
+        "particles",
+        "vertical"
+      ],
+      "blurb": "A star collapses into a black hole: real gravity, lensing, a narrated 30 s short.",
+      "description": null,
+      "preview": "projects/how-a-black-hole-is-born.poster.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ]
+}
